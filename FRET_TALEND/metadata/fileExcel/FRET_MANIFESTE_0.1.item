@@ -40,7 +40,7 @@
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsm-6fmEfGPBp5AXRX4Kg" label="DATE_CREATE" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsm_KfmEfGPBp5AXRX4Kg" label="USER_UPDATE" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsm_afmEfGPBp5AXRX4Kg" label="DATE_UPDATE" length="-1" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsm_qfmEfGPBp5AXRX4Kg" label="VOL" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsm_qfmEfGPBp5AXRX4Kg" label="VOL" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsm_6fmEfGPBp5AXRX4Kg" label="CODECOMPAGNIE_FK" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsnAKfmEfGPBp5AXRX4Kg" label="AEREMB" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_zSsnAafmEfGPBp5AXRX4Kg" label="HEURESAISIE" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>

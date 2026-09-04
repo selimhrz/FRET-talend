@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
-  <TalendMetadata:FileExcelConnection xmi:id="_ahKNsKfrEfGPBp5AXRX4Kg" name="FRET_CLASSEMENT" dataPackage="_ahKNsafrEfGPBp5AXRX4Kg" Server="Localhost 127.0.0.1" FilePath="C:/Users/selim/OneDrive/Bureau/PFE/FRET.xls" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="MANIFESTE" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" sheetList="CLASSEMENT:w&#xA;">
+  <TalendMetadata:FileExcelConnection xmi:id="_ahKNsKfrEfGPBp5AXRX4Kg" name="FRET_CLASSEMENT" dataPackage="_ahKNsafrEfGPBp5AXRX4Kg" Server="Localhost 127.0.0.1" FilePath="C:/Users/selim/OneDrive/Bureau/PFE/FRET.xls" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="LTA" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" sheetList="CLASSEMENT:w&#xA;">
     <sheetColumns>A</sheetColumns>
     <sheetColumns>B</sheetColumns>
     <sheetColumns>C</sheetColumns>
@@ -24,19 +24,42 @@
     <sheetColumns>U</sheetColumns>
     <sheetColumns>V</sheetColumns>
     <sheetColumns>W</sheetColumns>
+    <sheetColumns>X</sheetColumns>
+    <sheetColumns>Y</sheetColumns>
+    <sheetColumns>Z</sheetColumns>
+    <sheetColumns>AA</sheetColumns>
+    <sheetColumns>AB</sheetColumns>
+    <sheetColumns>AC</sheetColumns>
+    <sheetColumns>AD</sheetColumns>
+    <sheetColumns>AE</sheetColumns>
+    <sheetColumns>AF</sheetColumns>
+    <sheetColumns>AG</sheetColumns>
+    <sheetColumns>AH</sheetColumns>
+    <sheetColumns>AI</sheetColumns>
+    <sheetColumns>AJ</sheetColumns>
+    <sheetColumns>AK</sheetColumns>
+    <sheetColumns>AL</sheetColumns>
+    <sheetColumns>AM</sheetColumns>
+    <sheetColumns>AN</sheetColumns>
+    <sheetColumns>AO</sheetColumns>
+    <sheetColumns>AP</sheetColumns>
+    <sheetColumns>AQ</sheetColumns>
+    <sheetColumns>AR</sheetColumns>
+    <sheetColumns>AS</sheetColumns>
+    <sheetColumns>AT</sheetColumns>
   </TalendMetadata:FileExcelConnection>
   <orgomg.cwm.resource.record:RecordFile xmi:id="_ahKNsafrEfGPBp5AXRX4Kg" name="default" dataManager="_ahKNsKfrEfGPBp5AXRX4Kg">
     <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_ahKNsqfrEfGPBp5AXRX4Kg" id="_YawMwKfpEfGPBp5AXRX4Kg" label="CLASSEMENT">
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNs6frEfGPBp5AXRX4Kg" label="NUMLIGNECLASSEMENT" length="-1" talendType="id_Integer" key="true" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNtKfrEfGPBp5AXRX4Kg" label="NUMMANIFESTELTA_FK" length="-1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNtafrEfGPBp5AXRX4Kg" label="NUMLTA_FK" length="-1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNtafrEfGPBp5AXRX4Kg" label="NUMLTA_FK" length="-1" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNtqfrEfGPBp5AXRX4Kg" label="NUMLIGNE_FK" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNt6frEfGPBp5AXRX4Kg" label="NUMMANIFESTELTAR_FK" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNuKfrEfGPBp5AXRX4Kg" label="NUMLTAR_FK" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNuafrEfGPBp5AXRX4Kg" label="NUMLIGNER_FK" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNt6frEfGPBp5AXRX4Kg" label="NUMMANIFESTELTAR_FK" length="-1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNuKfrEfGPBp5AXRX4Kg" label="NUMLTAR_FK" length="-1" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNuafrEfGPBp5AXRX4Kg" label="NUMLIGNER_FK" length="-1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNuqfrEfGPBp5AXRX4Kg" label="NUMEXTRAIT_FK" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNu6frEfGPBp5AXRX4Kg" label="NUMEXTRAITR_FK" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNvKfrEfGPBp5AXRX4Kg" label="CODEAGENT_FK" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNvKfrEfGPBp5AXRX4Kg" label="CODEAGENT_FK" length="-1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNvafrEfGPBp5AXRX4Kg" label="CODERANG_FK" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNvqfrEfGPBp5AXRX4Kg" label="NUMMANIFESTE_FK" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ahKNv6frEfGPBp5AXRX4Kg" label="DATECLASSEMENT" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
