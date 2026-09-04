@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
-  <TalendMetadata:FileExcelConnection xmi:id="_zSqxwKfmEfGPBp5AXRX4Kg" name="FRET_MANIFESTE" dataPackage="_zSr_4KfmEfGPBp5AXRX4Kg" Server="Localhost 127.0.0.1" FilePath="C:/Users/selim/OneDrive/Bureau/PFE/FRET.xls" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="MANIFESTE" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" sheetList="CLASSEMENT:w&#xA;">
+  <TalendMetadata:FileExcelConnection xmi:id="_zSqxwKfmEfGPBp5AXRX4Kg" name="FRET_MANIFESTE" id="_zSZsAKfmEfGPBp5AXRX4Kg" dataPackage="_zSr_4KfmEfGPBp5AXRX4Kg" Server="Localhost 127.0.0.1" FilePath="C:/Users/selim/OneDrive/Bureau/PFE/FRET.xls" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="MANIFESTE" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" sheetList="MANIFESTE:w&#xA;">
     <sheetColumns>A</sheetColumns>
     <sheetColumns>B</sheetColumns>
     <sheetColumns>C</sheetColumns>

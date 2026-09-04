@@ -25,4 +25,19 @@
     "version" : "Latest",
     "type" : "routine"
   } ]
+}, {
+  "baseItem" : {
+    "id" : "_mTziEKf7EfGPBp5AXRX4Kg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_zSZsAKfmEfGPBp5AXRX4Kg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zSZsAKfmEfGPBp5AXRX4Kg - MANIFESTE",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
 } ]
