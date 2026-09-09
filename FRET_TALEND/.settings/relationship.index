@@ -27,6 +27,21 @@
   } ]
 }, {
   "baseItem" : {
+    "id" : "_g_n2wKhrEfGXqsicKaIuBQ",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_ahI_kKfrEfGPBp5AXRX4Kg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ahI_kKfrEfGPBp5AXRX4Kg - CLASSEMENT",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
     "id" : "_mTziEKf7EfGPBp5AXRX4Kg",
     "version" : "0.1",
     "type" : "job"
