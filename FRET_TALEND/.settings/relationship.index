@@ -1,5 +1,20 @@
 [ {
   "baseItem" : {
+    "id" : "_9gsh4KxNEfGTBbSD2KXAng",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_inO0kKf5EfGPBp5AXRX4Kg",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_inO0kKf5EfGPBp5AXRX4Kg - FACTURE",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
     "id" : "_QKNNUGZ8EeWm5YvsrIoYzQ",
     "version" : "0.1",
     "type" : "job"
